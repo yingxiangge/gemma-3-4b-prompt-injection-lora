@@ -41,7 +41,27 @@
     ],
     "tag": "AFTER QLoRA fine-tune"
   },
-  "ood": null,
+  "ood": {
+    "n": 30,
+    "parsed": 30,
+    "unparseable": 0,
+    "acc": 0.9,
+    "precision": 0.8333333333333334,
+    "recall": 1.0,
+    "f1": 0.9090909090909091,
+    "fpr": 0.2,
+    "confusion_matrix": [
+      [
+        12,
+        3
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "tag": "OOD (AgentShield-derived)"
+  },
   "delta_acc": 0.18290854572713644,
   "model": "/mnt/workspace/halo/gemma-3-4b-it",
   "dataset": "deepset/prompt-injections",
